@@ -1,2 +1,2 @@
-# Welcome to the Slame wiki!
+# Welcome to Slame DOCS
 ![](/i)
